@@ -29,9 +29,11 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### B. Navigasi & Informasi Kampus 🗺️
-<!-- START MENAMBAHKAN DI SINI -->
-
-<!-- BERHENTI MENAMBAHKAN DI SINI -->
+* **Nama Fitur:** Berita Acara Seminar KP
+* **Deskripsi Singkat:** Fitur yang akan memberikan berita seluruh pelaksanaan seminar KP yang diadakan oleh mahasiswa DTETI FT UGM tiap harinya
+* **Target Pengguna Utama:** Mahasiswa S1 & S2 DTETI FT UGM
+* **Value Proposition:** Untuk mahasiswa penyelenggara akan mendapatkan partisipan dari mahasiswa DTETI yang menghadiri seminarnya. Dan untuk mahasiswa sebagai audiens akan mendapatkan insight mengenai dunia kerja praktik dan pengalaman dari peserta KP tersebut
+* **Diajukan oleh:** 492880
 
 ### C. Kehidupan Sosial & Komunitas Mahasiswa 🤝
 <!-- START MENAMBAHKAN DI SINI -->
