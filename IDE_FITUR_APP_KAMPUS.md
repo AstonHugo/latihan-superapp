@@ -13,11 +13,11 @@ Tambahkan ide Anda sebagai satu blok entri baru.
 
 Format & Contoh Pengajuan Ide Fitur:
 
-* **Nama Fitur:** Project Makan Bergizi Gratis [Nama Fitur yang diusulkan]
-* **Deskripsi Singkat:** Fitur ini memungkinkan mahasiswa untuk mendapatkan makanan bergizi yang masih segar secara gratis setiap hari kerja di kampus. [Deskripsi Singkat]
-* **Target Pengguna Utama:** Mahasiswa S1 & S2 DTETI [Contoh lain: Dosen, Staf, Alumni]
-* **Value Proposition:** Meningkatkan kesehatan mahasiswa dan mengurangi tingkat kekerasan. [Contoh lain: Mempermudah akses informasi, Meningkatkan kolaborasi antar mahasiswa]
-* **Diajukan oleh:** 123456
+* **Nama Fitur:** Ghost Buster: Pencari ruang lock-in mahasiswa DTETI
+* **Deskripsi Singkat:** Fitur ini memungkinkan seluruh mahasiswa DTETI untuk meminjam ruangan (tidak hanya container merah), tetapi seluruh ruangan. Alasan peminjaman ruangan dapat keperluan kerja kelompok hingga ruang ambil data skripsi.
+* **Target Pengguna Utama:** Mahasiswa S1 & S2 DTETI 
+* **Value Proposition:** Meningkatkan produktivitas mahasiswa DTETI dan kenyamanan dalam kemudahan mencari ruangan.
+* **Diajukan oleh:** 522436
 
 ## Kategori Ide Fitur
 
@@ -25,25 +25,5 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 
 ### A. Akademik & Pembelajaran 📚
 <!-- START MENAMBAHKAN DI SINI -->
-
-<!-- BERHENTI MENAMBAHKAN DI SINI -->
-
-### B. Navigasi & Informasi Kampus 🗺️
-<!-- START MENAMBAHKAN DI SINI -->
-
-<!-- BERHENTI MENAMBAHKAN DI SINI -->
-
-### C. Kehidupan Sosial & Komunitas Mahasiswa 🤝
-<!-- START MENAMBAHKAN DI SINI -->
-
-<!-- BERHENTI MENAMBAHKAN DI SINI -->
-
-### D. Administrasi & Layanan Pendukung ⚙️
-<!-- START MENAMBAHKAN DI SINI -->
-
-<!-- BERHENTI MENAMBAHKAN DI SINI -->
-
-### E. Ide Inovatif Lainnya ✨
-<!-- START MENAMBAHKAN DI SINI -->
-
+Ide Fitur: dashboard mahasiswa, navigation bar untuk peminjaman ruang. Ditampilkan list ruangan yang available tiap harinya. Fitur peminjamannya adalah berupa waktu tiap jamnya sehingga tidak dalam satuan hari. Mahasiswa dapat memilih tiap ruangan, menginputkan alasan kebutuhan, inputan validitas bahwa yang bersangkutan adalah mahasiswa DTETI.
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
