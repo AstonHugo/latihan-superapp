@@ -29,9 +29,11 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### B. Navigasi & Informasi Kampus 🗺️
-<!-- START MENAMBAHKAN DI SINI -->
-
-<!-- BERHENTI MENAMBAHKAN DI SINI -->
+* **Nama Fitur:** Project Tracking Parkir Kampus Teknik
+* **Deskripsi Singkat:** Fitur ini memungkinkan mahasiswa, Staf SHE, dan tenaga pendidik untuk melihat dan mengecek apakah parkiran sudah penuh atau belum
+* **Target Pengguna Utama:** Seluruh Civitas Fakultas Teknik UGM
+* **Value Proposition:** Mempermudah dan meringankan beban penempatan parkir
+* **Diajukan oleh:** Muhammad Mulat Adi Wardhana
 
 ### C. Kehidupan Sosial & Komunitas Mahasiswa 🤝
 <!-- START MENAMBAHKAN DI SINI -->
