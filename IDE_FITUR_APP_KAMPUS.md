@@ -40,7 +40,11 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 
 ### D. Administrasi & Layanan Pendukung ⚙️
 <!-- START MENAMBAHKAN DI SINI -->
-
+* **Nama Fitur:** Layanan Bantuan Klaim Absen
+* **Deskripsi Singkat:** Fitur ini memungkinkan mahasiswa untuk klaim absen mata kuliah dimana saja tidak perlu ke akademik.
+* **Target Pengguna Utama:** Mahasiswa S1 DTETI 
+* **Value Proposition:** Mempermudah proses klaim absen bagi mahasiswa dan mempermudah pelacakan histori klaim absen oleh mahasiswa
+* **Diajukan oleh:** 519131
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### E. Ide Inovatif Lainnya ✨
