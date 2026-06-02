@@ -30,7 +30,11 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 
 ### B. Navigasi & Informasi Kampus 🗺️
 <!-- START MENAMBAHKAN DI SINI -->
-
+* **Nama Fitur:** Informasi Ketentuas Ujian Akhir Semester
+* **Deskripsi Singkat:** Fitur ini berfungsi untuk menyalurkan informasi terkait UAS dari matkul yang berasal langsung dari Dosen Pengampu.
+* **Target Pengguna Utama:** Seluruh Mahasiswa DTETI
+* **Value Proposition:** Mempermudah akses informasi bagi mahasiswa yang akan mengikuti UAS.
+* **Diajukan oleh:** 512030
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### C. Kehidupan Sosial & Komunitas Mahasiswa 🤝
