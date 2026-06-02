@@ -35,7 +35,11 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 
 ### C. Kehidupan Sosial & Komunitas Mahasiswa 🤝
 <!-- START MENAMBAHKAN DI SINI -->
-
+* **Nama Fitur:** Sale Event for Secondhand Stuff
+* **Deskripsi Singkat:** Fitur ini merupakan integrasi dari event second hand sale yang diadakan oleh komunitas mahasiswa. Dalam fitur ini inventoris pengumpulan barang dilakukan untuk event dan catatan administrasi.
+* **Target Pengguna Utama:** Mahasiswa dan Staff DTETI UGM
+* **Value Proposition:** Meningkatkan kepedulian lingkungan yaitu pengolahan barang-barang supaya tidak menjadi limbah saja. Benefit dari event dapat digunakan untuk organisasi maupun charity.
+* **Diajukan oleh:** 494882
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### D. Administrasi & Layanan Pendukung ⚙️
