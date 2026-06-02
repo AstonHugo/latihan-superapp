@@ -35,7 +35,11 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 
 ### C. Kehidupan Sosial & Komunitas Mahasiswa 🤝
 <!-- START MENAMBAHKAN DI SINI -->
-
+* **Nama Fitur:** Sosial Media Akademisi untuk Rekomendasi Tempat Makan Sekitar Kampus
+* **Deskripsi Singkat:** Fitur ini bertujuan untuk menampilkan feed instan (upload dan melihat postingan orang) tentang tempat makan yang recommended.
+* **Target Pengguna Utama:** Seluruh akademisi (mahasiswa, dosen, tendik, PK4L)
+* **Value Proposition:** Meningkatkan kolaborasi sosial, refreshment di tengah formalitas kampus.
+* **Diajukan oleh:** 516897
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### D. Administrasi & Layanan Pendukung ⚙️
