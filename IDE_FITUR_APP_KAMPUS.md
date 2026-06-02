@@ -25,7 +25,11 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 
 ### A. Akademik & Pembelajaran 📚
 <!-- START MENAMBAHKAN DI SINI -->
-
+* **Nama Fitur:** Portal Internal Mahasiswa
+* **Deskripsi Singkat:** Fitur ini memungkinkan mahasiswa untuk mendapatkan akses ke semua informasi (terutama yang bersifat internal dan [mungkin sementara] hanya perlu diketahui oleh civitas akademika) secara cepat, misal seluruh info mengenai Seminar KP, tempat KP dan Magang, atau bahkan menjadi sesi tanya jawab selayaknya Twitter.
+* **Target Pengguna Utama:** Segenap civitas akademika DTETI (terutama mahasiswa dan dosen)
+* **Value Proposition:** Mempermudah akses informasi.
+* **Diajukan oleh:** 517440
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### B. Navigasi & Informasi Kampus 🗺️
