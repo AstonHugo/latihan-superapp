@@ -25,10 +25,10 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 
 ### A. Akademik & Pembelajaran 📚
 <!-- START MENAMBAHKAN DI SINI -->
-* **Nama Fitur:** Pemberitahuan Pergantian Jadwal Kuliah oleh Dosen
+* **Nama Fitur:** Pemberitahuan Pergantian Jadwal Kuliah
 * **Deskripsi Singkat:** Fitur ini memungkinkan mahasiswa untuk mendapatkan pemberitahuan jika perkuliahan yang diikutinya mengalami perubahan jadwal karena hari libur, dosen yang berhalangan hadir, atau kendala-kendala lainnya.
-* **Target Pengguna Utama:** Dosen, Staf Akademik, dan Mahasiswa
-* **Value Proposition:** Memberikan kemudahan bagi dosen dan staf akademik untuk memberi tahu mahasiswa bahwa terdapat perubahan jadwal perkuliahan.
+* **Target Pengguna Utama:** Dosen, Staf Akademik, dan Mahasiswa.
+* **Value Proposition:** Memberikan kemudahan bagi dosen dan staf akademik untuk memberi tahu mahasiswa bahwa terdapat perubahan jadwal perkuliaha.
 * **Diajukan oleh:** 523051
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
