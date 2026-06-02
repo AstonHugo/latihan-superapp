@@ -30,7 +30,13 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 
 ### B. Navigasi & Informasi Kampus 🗺️
 <!-- START MENAMBAHKAN DI SINI -->
+Portal Informasi DTETI adalah layanan portal informasi terpadu yang mengintegrasikan semua informasi seputar DTETI baik itu berupa akademik dan pembelajaran, navigasi dan informasi kampus, kehidupan sosial dan komunitas mahasiswa, administrasi dan layanan pendukung. Pada portal ini terdapat beberapa channel yang bisa diikuti oleh baik mahasiswa, tenaga pendidik, bahkan dosen sekalipun, channel-channel tersebut berupa:
+1. Channel Akademik & Pembelajaran
+2. Channel Navigasi & Informasi Kampus
+3. Channel Kehidupan Sosial & Komunitas Mahasiswa
+4. Channel Administrasi & Layanan Pendukung
 
+Semua channel terintegrasi dan bisa dikelola dengan baik oleh tenaga pendidik, dosen terkait, hingga mahasiswa yang memiliki wewenang untuk menyebarkan informasi mengenai hal-hal seputar DTETI, baik itu berupa informasi kerja praktik, seminar kerja praktik, ide penelitian, rekrutmen anggota penelitian, rekrutmen kepanitiaan, rekrutmen organisasi mahasiswa, daftar lomba yang dibuka, daftar beasiswa yang dibuka, hingga prestasi mahasiswa, semuanya disebarkan secara real-time.
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### C. Kehidupan Sosial & Komunitas Mahasiswa 🤝
