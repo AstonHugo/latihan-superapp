@@ -25,7 +25,11 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 
 ### A. Akademik & Pembelajaran 📚
 <!-- START MENAMBAHKAN DI SINI -->
-
+* **Nama Fitur:** Smart To Do List
+* **Deskripsi Singkat:** Memberikan fitur To Do List yang memiliki filter mata kuliah untuk organisasi jadwal dan kepentingan tugas yang lebih teratur
+* **Target Pengguna Utama:** Mahasiswa dan Dosen DTETI
+* **Value Proposition:** Membuat tugas-tugas yang dimiliki tiap anggota DTETI dapat teratur dan mudah untuk diorganisasi berdasarkan jadwal dan kepentingannya.
+* **Diajukan oleh:** 519144
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### B. Navigasi & Informasi Kampus 🗺️
