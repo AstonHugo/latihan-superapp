@@ -40,7 +40,11 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 
 ### D. Administrasi & Layanan Pendukung ⚙️
 <!-- START MENAMBAHKAN DI SINI -->
-
+* **Nama Fitur:** Project Peminjaman Ruang
+* **Deskripsi Singkat:** Fitur ini memungkinkan mahasiswa untuk mendapatkan informasi terkait ketersediaan ruang, waktu kosong dan jumlah kapasitas ruang
+* **Target Pengguna Utama:** Mahasiswa & Dosen DTETI
+* **Value Proposition:** Memudahkan mahasiswa dan dosen untuk meminjam ruang untuk berkegiatan
+* **Diajukan oleh:** 512647
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### E. Ide Inovatif Lainnya ✨
