@@ -56,7 +56,6 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 
 * **Value Proposition:** Mempermudah mahasiswa menemukan dan memanfaatkan fasilitas digital yang disediakan kampus, seperti Azure for Students, GitHub Student Developer Pack, Microsoft 365 Education, JetBrains Student License, dan layanan pendukung akademik lainnya, sehingga mendukung pembelajaran, penelitian, dan pengembangan keterampilan teknologi.
 
-* **Diajukan oleh:** [222222] - [wantutri]
 
 Ini penjelasan yang saya buat
 
