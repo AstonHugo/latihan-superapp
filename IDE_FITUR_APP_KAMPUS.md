@@ -29,9 +29,11 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### B. Navigasi & Informasi Kampus 🗺️
-<!-- START MENAMBAHKAN DI SINI -->
-
-<!-- BERHENTI MENAMBAHKAN DI SINI -->
+Nama Fitur: Maps for UGM
+Deskripsi Singkat: Maps yang berisi denah kampus ugm secara detaikl
+Target Pengguna Utama: Seluruh civitas dan masyarakat yang ingin mengenal kampus
+Value Proposition: Mempermudah akses informasi dan memperluas pengetahuan masyarakat/civitas mengenai UGM
+Diajukan oleh: 23/513968/TK/56455
 
 ### C. Kehidupan Sosial & Komunitas Mahasiswa 🤝
 <!-- START MENAMBAHKAN DI SINI -->
