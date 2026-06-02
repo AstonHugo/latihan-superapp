@@ -47,3 +47,15 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 <!-- START MENAMBAHKAN DI SINI -->
 
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
+
+* **Nama Fitur:** Pusat Layanan Digital Mahasiswa UGM
+
+* **Deskripsi Singkat:** Fitur ini menyediakan informasi berbagai layanan digital gratis yang dapat diakses mahasiswa UGM menggunakan akun kampus. Mahasiswa dapat melihat daftar layanan, manfaat, syarat akses, panduan aktivasi, serta tautan menuju layanan tersebut.
+
+* **Target Pengguna Utama:** Mahasiswa S1 & S2 DTETI
+
+* **Value Proposition:** Mempermudah mahasiswa menemukan dan memanfaatkan fasilitas digital yang disediakan kampus, seperti Azure for Students, GitHub Student Developer Pack, Microsoft 365 Education, JetBrains Student License, dan layanan pendukung akademik lainnya, sehingga mendukung pembelajaran, penelitian, dan pengembangan keterampilan teknologi.
+
+
+Ini penjelasan yang saya buat
+
