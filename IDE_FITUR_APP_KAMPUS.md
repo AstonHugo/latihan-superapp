@@ -45,5 +45,5 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 
 ### E. Ide Inovatif Lainnya ✨
 <!-- START MENAMBAHKAN DI SINI -->
-
+Inovasi fitur selanjutnya yaitu Kalkulator IPK untuk membantu semua mahasiswa DTETI FT UGM mendapatkan gambaran target IPK selanjutnya yang harus dicapai berapa dan harus ambil berapa SKS. 
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
