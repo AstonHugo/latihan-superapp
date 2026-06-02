@@ -40,7 +40,11 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 
 ### D. Administrasi & Layanan Pendukung ⚙️
 <!-- START MENAMBAHKAN DI SINI -->
-
+* **Nama Fitur:** Project Alarm Reminder Kelas
+* **Deskripsi Singkat:** Fitur ini memungkinkan mahasiswa untuk mengingat dan diingatkan bahwa akan ada kelas.
+* **Target Pengguna Utama:** Mahasiswa S1 & S2 DTETI 
+* **Value Proposition:** Mengurangi risiko mahasiswa terlambat untuk masuk kelas karena tertidur atau terlupa.
+* **Diajukan oleh:** 519650
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### E. Ide Inovatif Lainnya ✨
