@@ -40,7 +40,7 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 
 ### D. Administrasi & Layanan Pendukung ⚙️
 <!-- START MENAMBAHKAN DI SINI -->
-
+Biometric identifikasi untuk menjaga tinggi privasi civitas akademik agar terhindar dari peretasan, pencurian identitas, akses tidak berwenang, dan kehilangan akun. 
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### E. Ide Inovatif Lainnya ✨
