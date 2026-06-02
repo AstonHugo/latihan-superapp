@@ -45,5 +45,9 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 
 ### E. Ide Inovatif Lainnya ✨
 <!-- START MENAMBAHKAN DI SINI -->
-
+* **Nama Fitur:** Tilang terintegrasi dengan Fakultas dan Polisi
+* **Deskripsi Singkat:** Fitur ini memungkinkan mahasiswa untuk mengecek apakah dia ditilang di lingkungan kampus dan membayarnya langsung
+* **Target Pengguna Utama:** Mahasiswa, Dosen, Tendik
+* **Value Proposition:** Meningkatkan ketertiban di lingkungan kampus
+* **Diajukan oleh:** 515259
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
