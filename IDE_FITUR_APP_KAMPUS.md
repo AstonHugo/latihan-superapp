@@ -25,7 +25,11 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 
 ### A. Akademik & Pembelajaran 📚
 <!-- START MENAMBAHKAN DI SINI -->
-
+* **Nama Fitur:** Project Presensi
+* **Deskripsi Singkat:** Fitur ini memungkinkan mahasiswa untuk melakukan presensi
+* **Target Pengguna Utama:** Mahasiswa S1, S2, dan S3 DTETI 
+* **Value Proposition:** Memungkinkan akademik dalam mencatat kehadiran mahasiswa
+* **Diajukan oleh:** 521518
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### B. Navigasi & Informasi Kampus 🗺️
