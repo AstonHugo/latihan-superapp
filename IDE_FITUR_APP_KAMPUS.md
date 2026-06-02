@@ -25,7 +25,11 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 
 ### A. Akademik & Pembelajaran 📚
 <!-- START MENAMBAHKAN DI SINI -->
-
+* **Nama Fitur:** Community Calendar
+* **Deskripsi Singkat:** Fitur ini memungkinkan mahasiswa untuk memasukkan deadline dan jadwal penting terkait perkuliahan ke kalendar yang dapat diakses oleh mahasiswa lainnya. [Deskripsi Singkat]
+* **Target Pengguna Utama:** Seluruh Mahasiswa DTETI
+* **Value Proposition:** Meningkatkan disiplin dan rasa kepedulian antar mahasiswa.
+* **Diajukan oleh:** 513576
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### B. Navigasi & Informasi Kampus 🗺️
