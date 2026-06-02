@@ -39,9 +39,11 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### D. Administrasi & Layanan Pendukung ⚙️
-<!-- START MENAMBAHKAN DI SINI -->
-
-<!-- BERHENTI MENAMBAHKAN DI SINI -->
+* **Nama Fitur:** Pendaftaran IT Club
+* **Deskripsi Singkat:** Fitur ini memungkinkan mahasiswa mendaftarkan dirinya pada club yang sesuai dengan minat mahasiswa 
+* **Target Pengguna Utama:** Mahasiswa S1 & S2 DTETI 
+* **Value Proposition:** Mempermudah administrasi & tracking pertumbuhan mahasiswa di dalam club bidang
+* **Diajukan oleh:** 123456
 
 ### E. Ide Inovatif Lainnya ✨
 <!-- START MENAMBAHKAN DI SINI -->
