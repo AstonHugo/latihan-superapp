@@ -23,27 +23,47 @@ Format & Contoh Pengajuan Ide Fitur:
 
 Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda merasa fitur tersebut tidak cocok dengan kategori yang ada, silakan tambahkan di bagian "Ide Inovatif Lainnya". Lakukan penulisan markdown dengan baik, menghindari violation pada format markdown.
 
-### A. Akademik & Pembelajaran 📚
-<!-- START MENAMBAHKAN DI SINI -->
 
-<!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### B. Navigasi & Informasi Kampus 🗺️
-<!-- START MENAMBAHKAN DI SINI -->
+# Ide Fitur: Notif Event Mahasiswa 
+Tujuan: Memberi pemberitahuan singkat kepada mahasiswa tentang event kampus (seminar, workshop, pendaftaran, deadline tugas).
 
-<!-- BERHENTI MENAMBAHKAN DI SINI -->
+1. Ringkasan Fitur
+	- Notifikasi push in-app dan/atau email untuk event yang diikuti atau relevan.
+	- Pilihan preferensi: semua event / hanya yang diikuti / hanya fakultas/program.
 
-### C. Kehidupan Sosial & Komunitas Mahasiswa 🤝
-<!-- START MENAMBAHKAN DI SINI -->
+2. Alur Sederhana
+	- Admin/penyelenggara bikin event (judul, deskripsi singkat, tanggal/waktu, lokasi, tag).
+	- Mahasiswa bisa "ikuti" event atau memilih kategori.
+	- Sistem mengirim notifikasi pengingat 24 jam dan 1 jam sebelum event, serta pengumuman pendaftaran dibuka/ditutup.
 
-<!-- BERHENTI MENAMBAHKAN DI SINI -->
+3. UI Minimal
+	- Halaman Event: daftar event dengan tombol "Ikuti".
+	- Halaman Notifikasi: daftar notifikasi terbaru, status terbaca/terkirim.
+	- Preferensi Notif di Profil: on/off push, on/off email, kategori.
 
-### D. Administrasi & Layanan Pendukung ⚙️
-<!-- START MENAMBAHKAN DI SINI -->
+4. Backend Minimal
+	- Tabel Event: id, title, summary, start_datetime, end_datetime, location, tags, organizer_id.
+	- Tabel Subscriptions: user_id, event_id, category_pref.
+	- Tabel Notifications: id, user_id, event_id, type, send_time, status.
+	- Job scheduler: check events and enqueue notifikasi pada waktu yang ditentukan (24h, 1h).
 
-<!-- BERHENTI MENAMBAHKAN DI SINI -->
+5. Notifikasi
+	- Channel: in-app push (required), email (optional).
+	- Konten singkat: [Waktu] Judul Event — Lokasi. Tombol "Lihat".
 
-### E. Ide Inovatif Lainnya ✨
-<!-- START MENAMBAHKAN DI SINI -->
+6. Contoh Pesan
+	- Pengingat 24 jam: "Besok 14:00 — Seminar AI: Dasar hingga Lanjut. Lokasi: Aula B. Lihat detail."
+	- Pendaftaran dibuka: "Pendaftaran Seminar X dibuka. Daftar sekarang."
 
-<!-- BERHENTI MENAMBAHKAN DI SINI -->
+7. Prioritas Implementasi (MVP)
+	- CRUD event + tombol Ikuti.
+	- Scheduler sederhana mengirim notifikasi in-app 24h dan 1h.
+	- Halaman notifikasi dan mark-as-read.
+
+8. Acceptance Criteria
+	- Mahasiswa yang mengikuti event menerima notifikasi in-app pada waktu yang ditentukan.
+	- Notifikasi dapat ditandai terbaca dan tampil di halaman notifikasi.
+
+```
