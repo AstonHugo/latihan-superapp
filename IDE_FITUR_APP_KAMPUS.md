@@ -25,7 +25,11 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 
 ### A. Akademik & Pembelajaran 📚
 <!-- START MENAMBAHKAN DI SINI -->
-
+* **Nama Fitur:** Catatan Soal 
+* **Deskripsi Singkat:** Fitur ini memungkinkan mahasiswa untuk mendapatkan berbagai soal (seperti soal ujian, pr, tugas, tutorial) dalam 1 sumber terpercaya beserta jawaban
+* **Target Pengguna Utama:** Mahasiswa S1 DTETI
+* **Value Proposition:** Mempermudah akses informasi dan membantu menaikan motivasi dan nilai mahasiswa. 
+* **Diajukan oleh:** 522605
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### B. Navigasi & Informasi Kampus 🗺️
