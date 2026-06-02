@@ -1,4 +1,6 @@
 # Template Repository: Log Ide Fitur DTETI SuperApp 💡
+A. Akademik & Pembelajaran
+Pembuatan reminder untuk semua informasi atau deadline di google kalender.
 
 Selamat datang di template repository untuk Studi Kasus 0.
 
