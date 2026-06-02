@@ -26,6 +26,7 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 ### A. Akademik & Pembelajaran 📚
 <!-- START MENAMBAHKAN DI SINI -->
 
+
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### B. Navigasi & Informasi Kampus 🗺️
@@ -40,7 +41,11 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 
 ### D. Administrasi & Layanan Pendukung ⚙️
 <!-- START MENAMBAHKAN DI SINI -->
-
+* **Nama Fitur:** Laporan Anonim
+* **Deskripsi Singkat:** Fitur ini memungkinkan mahasiswa untuk melaporkan kejadian ataupun hal-hal yang merugikan bagi pelapor maupun banyak orang di lingkungan DTETI tanpa menyantumkan nama dari pelapor. Contoh kejadiannya seperti kekerasan verbal atau non-verbal, dosen yang tidak bertanggung jawab terhadap tugasnya, pencurian, serta kejadian merugikan lainnya.
+* **Target Pengguna Utama:** Seluruh mahasiswa DTETI
+* **Value Proposition:** Meningkatkan kesehatan jiwa dan raga dari mahasiswa DTETI serta mengurangi risiko kejahatan dalam berbagai bentuk.
+* **Diajukan oleh:** 522772
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### E. Ide Inovatif Lainnya ✨
