@@ -30,7 +30,11 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 
 ### B. Navigasi & Informasi Kampus 🗺️
 <!-- START MENAMBAHKAN DI SINI -->
-
+* **Nama Fitur:** Portal Informasi terpadu untuk lowongan kerja praktik mahasiswa DTETI FT UGM
+* **Deskripsi Singkat:** Fitur ini diajukan denagn tujuan untuk mengintegrasikan suatu sistem terpadu yang berisi informasi lowongan kesempatan kerja praktik yang tersedia dari perusahaan, mitra, maupun dari DTETI sendiri.
+* **Target Pengguna Utama:** Seluruh mahasiswa DTETI
+* **Value Proposition:** Membantu mahasiswa dalam memberikan informasi dan pengetahuan terkait lowongan kerja praktik yang tersedia.
+* **Diajukan oleh:** Amira Syafika Pohan [23/514788/TK/56518]
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### C. Kehidupan Sosial & Komunitas Mahasiswa 🤝
