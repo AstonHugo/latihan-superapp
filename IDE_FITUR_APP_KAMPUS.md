@@ -25,7 +25,11 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 
 ### A. Akademik & Pembelajaran 📚
 <!-- START MENAMBAHKAN DI SINI -->
-
+* **Nama Fitur:** Kontak Dosen
+* **Deskripsi Singkat:** Fitur ini memungkinkan mahasiswa untuk mengontak dosen untuk keperluan akademik maupun non-akademik
+* **Target Pengguna Utama:** Mahasiswa S1 & S2 DTETI, Staff
+* **Value Proposition:** Mempermudah akses informasi
+* **Diajukan oleh:** 521764
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### B. Navigasi & Informasi Kampus 🗺️
