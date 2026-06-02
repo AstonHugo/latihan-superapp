@@ -20,12 +20,15 @@ Format & Contoh Pengajuan Ide Fitur:
 * **Diajukan oleh:** 123456
 
 ## Kategori Ide Fitur
-
 Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda merasa fitur tersebut tidak cocok dengan kategori yang ada, silakan tambahkan di bagian "Ide Inovatif Lainnya". Lakukan penulisan markdown dengan baik, menghindari violation pada format markdown.
 
 ### A. Akademik & Pembelajaran 📚
 <!-- START MENAMBAHKAN DI SINI -->
-
+* **Nama Fitur:** Reminder Tugas DTETI
+* **Deskripsi Singkat:** Fitur ini memungkinkan mahasiswa untuk diberi pemeberitahuan tentang tugas apa aja yang di berikan, dan mengingatkan sehari sebelum tugas dikumpulkan
+* **Target Pengguna Utama:** Mahasiswa S1 & S2 DTETI 
+* **Value Proposition:** Membantu mahasiswa untuk mengingat tugas
+* **Diajukan oleh:** 512856
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### B. Navigasi & Informasi Kampus 🗺️
