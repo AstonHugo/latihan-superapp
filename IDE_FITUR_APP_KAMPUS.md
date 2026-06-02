@@ -40,7 +40,11 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 
 ### D. Administrasi & Layanan Pendukung ⚙️
 <!-- START MENAMBAHKAN DI SINI -->
-
+* **Nama Fitur:** Chatbot untuk Kebijakan Departemen.
+* **Deskripsi Singkat:** Fitur ini memungkinkan mahasiswa ataupun tendik untuk mendapatkan informasi tentang kebijakan di dalam Departemen dengan lebih mudah.
+* **Target Pengguna Utama:** Semua elemen departemen.
+* **Value Proposition:** Mempermudah akses informasi tentang kebijakan departemen untuk mahasiswa maupun tendik.
+* **Diajukan oleh:** 517921
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### E. Ide Inovatif Lainnya ✨
