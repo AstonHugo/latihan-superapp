@@ -26,6 +26,12 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 ### A. Akademik & Pembelajaran 📚
 <!-- START MENAMBAHKAN DI SINI -->
 
+* **Nama Fitur:** Reminder Praktikum
+* **Deskripsi Singkat:** Fitur ini memungkinkan mahasiswa untuk menerima notifikasi/reminder otomatis tentang jadwal praktikum yang akan datang, deadline pengumpulan laporan praktikum, dan informasi penting lainnya terkait kegiatan praktikum. Sistem ini juga dapat mengirimkan reminder untuk persiapan dan peraturan yang harus dipatuhi sebelum melaksanakan praktikum.
+* **Target Pengguna Utama:** Mahasiswa S1 DTETI FT UGM
+* **Value Proposition:** Meningkatkan kedisiplinan dan mengurangi keterlambatan serta ketidakhadiran dalam praktikum, mempermudah mahasiswa untuk mengelola waktu dan deadline, serta memastikan mahasiswa tidak lupa akan kewajiban dan informasi penting terkait praktikum mereka.
+* **Diajukan oleh:** Olivia Nefri - 23/514860/TK/56532
+
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### B. Navigasi & Informasi Kampus 🗺️
