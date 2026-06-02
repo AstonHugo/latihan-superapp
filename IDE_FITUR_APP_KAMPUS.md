@@ -35,7 +35,11 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 
 ### C. Kehidupan Sosial & Komunitas Mahasiswa 🤝
 <!-- START MENAMBAHKAN DI SINI -->
-
+* **Nama Fitur:** Fitur Add Friend
+* **Deskripsi Singkat:** Fitur ini memungkinkan mahasiswa untuk menambahkan teman sebagai relasi dan dasar untuk memberikan rekomendasi unggahan kedepannya.
+* **Target Pengguna Utama:** Seluruh Mahasiswa
+* **Value Proposition:** Meningkatkan kolaborasi antar mahasiswa
+* **Diajukan oleh:** 518824
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### D. Administrasi & Layanan Pendukung ⚙️
