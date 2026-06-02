@@ -45,5 +45,10 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 
 ### E. Ide Inovatif Lainnya ✨
 <!-- START MENAMBAHKAN DI SINI -->
+* **Nama Fitur:** Print Foto Wajah
+* **Deskripsi Singkat:** Fitur ini memungkinkan mahasiswa untuk mencetak foto wajah kamu yang tertaut di akun.
+* **Target Pengguna Utama:** Seluruh pengguna.
+* **Value Proposition:** Memudahkan pengguna untuk mencetak foto wajahnya.
+* **Diajukan oleh:** 518266
 
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
