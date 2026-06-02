@@ -34,9 +34,11 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### C. Kehidupan Sosial & Komunitas Mahasiswa 🤝
-<!-- START MENAMBAHKAN DI SINI -->
-
-<!-- BERHENTI MENAMBAHKAN DI SINI -->
+* **Nama Fitur:** Pengumuman-Seminar-KP-Terpusat
+* **Deskripsi Singkat:** Fitur ini memungkinkan mahasiswa untuk mendapatkan informasi mengenai pengadaan seminar KP secara terpusat
+* **Target Pengguna Utama:** Mahasiswa S1 (khususnya yang akan seminar KP atau sidang skripsi)
+* **Value Proposition:** Mempermudah akses informasi, tidak takut kehilangan kesempatan untuk memenuhi kewajiban sekaligus mendapatkan insight berguna dari pengalaman teman-teman yang mengadakan seminar KP
+* **Diajukan oleh:** 517643
 
 ### D. Administrasi & Layanan Pendukung ⚙️
 <!-- START MENAMBAHKAN DI SINI -->
