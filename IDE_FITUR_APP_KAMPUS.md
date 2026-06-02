@@ -25,7 +25,11 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 
 ### A. Akademik & Pembelajaran 📚
 <!-- START MENAMBAHKAN DI SINI -->
-
+* **Nama Fitur:** Papan Project Dosen
+* **Deskripsi Singkat:** Fitur ini memungkinkan mahasiswa untuk membantu dosen mendapat mahasiswa membantu project dan memungkinkan mahasiswa berkontribusi dalam sebuah project
+* **Target Pengguna Utama:** Mahasiswa dan Dosen
+* **Value Proposition:** Meningkatkan pengalaman mahasiswa dalam sebuah project dan memungkinkan dosen mendapat mahaiswa untuk membantu project tersebut
+* **Diajukan oleh:** 518119
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### B. Navigasi & Informasi Kampus 🗺️
