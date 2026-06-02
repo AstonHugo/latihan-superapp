@@ -40,7 +40,11 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 
 ### D. Administrasi & Layanan Pendukung ⚙️
 <!-- START MENAMBAHKAN DI SINI -->
-
+* **Nama Fitur:** Peminjaman Ruang
+* **Deskripsi Singkat:** Fitur ini memungkinkan mahasiswa meminjam ruangan yang ada di DTETI dengan mudah
+* **Target Pengguna Utama:** Mahasiswa S1, S2, S3, dan Dosen
+* **Value Proposition:** Meningkatkan kemudahan civitas akademika DTETI dalam meminjam ruangan agar peminjaman dapat berlangsung cepat dan efisien
+* **Diajukan oleh:** 512404
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### E. Ide Inovatif Lainnya ✨
