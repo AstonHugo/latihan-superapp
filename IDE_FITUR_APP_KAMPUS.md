@@ -25,7 +25,11 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 
 ### A. Akademik & Pembelajaran 📚
 <!-- START MENAMBAHKAN DI SINI -->
-
+* **Nama Fitur:** Info Capstone Valid
+* **Deskripsi Singkat:** Fitur ini memungkinkan mahasiswa untuk mendapatkan informasi Capstone yang valid dan lengkap dengan timeline yang terstruktur untuk mata kuliah Capstone. [Deskripsi Singkat]
+* **Target Pengguna Utama:** Mahasiswa S1, Dosen, dan Staff DTETI
+* **Value Proposition:** Mempermudah akses informasi dan meningkatkan pemahaman mahasiswa terkait mata kuliah Capstone
+* **Diajukan oleh:** 512630
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### B. Navigasi & Informasi Kampus 🗺️
