@@ -30,7 +30,11 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 
 ### B. Navigasi & Informasi Kampus 🗺️
 <!-- START MENAMBAHKAN DI SINI -->
-
+Nama Fitur: Rute Penunjuk Arah Fakultas dan Departemen UGM
+Deskripsi Singkat: Fitur ini memungkinkan mahasiswa ataupun masyarakat umum seperti calon mahasiswa untuk bisa mengetahui alur dan rute menuju fakultas atau departemen yang dituju dengan menunjukkan arah dan petunjuk.
+Target Pengguna Utama: Mahasiswa dan Masyarakat Umum
+Value Proposition: Memudahkan mahasiswa dan masyarakat umum yang belum pernah ke suatu fakultas atau departemen agar bisa dengan mudah mengetahui rute dan alur perjalanannya.
+Diajukan oleh: 520148
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### C. Kehidupan Sosial & Komunitas Mahasiswa 🤝
