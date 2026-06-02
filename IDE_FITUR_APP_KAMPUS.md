@@ -45,5 +45,9 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 
 ### E. Ide Inovatif Lainnya ✨
 <!-- START MENAMBAHKAN DI SINI -->
-
+* **Nama Fitur:** Pelacakan Tingkat Kultivasi Mahasiswa
+* **Deskripsi Singkat:** Fitur ini ditujukan untuk melacak progress mahasiswa dalam course yang tersedia yaitu course kultivasi. Pelacakan dilakukan secara real time per mahasiswa untuk menjaga akurasi pencatatan.
+* **Target Pengguna Utama:** Mahasiswa S1 & S2 DTETI Yang Mengambil Course Kultivasi
+* **Value Proposition:** Mempermudah akses informasi bagi mahasiswa dan pengajar untuk melacak progress masing-masing dan meningkatkan efisiensi perkembangan
+* **Diajukan oleh:** 518350
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
