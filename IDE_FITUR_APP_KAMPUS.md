@@ -25,7 +25,11 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 
 ### A. Akademik & Pembelajaran 📚
 <!-- START MENAMBAHKAN DI SINI -->
-
+* **Nama Fitur:** Kumpulan Referensi Perkuliahan
+* **Deskripsi Singkat:** Fitur ini memungkinkan mahasiswa untuk mendapatkan sumber referensi terpusat yang disusun berdasarkan mata kuliah serta dosen pengampu yang menggunakan referensi tersebut sehingga memungkinkan mahasiswa untuk mendapatkan akses penuh terhadap sumber pembelajaran yang sesuai dengan mata kuliah yang diikuti.
+* **Target Pengguna Utama:** Mahasiswa S1 DTETI 
+* **Value Proposition:** Mempermudah mahasiswa menemukan referensi yang sesuai untuk mendukung kegiatan pembelajaran pada mata kuliah dengan dosen pengampu spesifik.
+* **Diajukan oleh:** 521475
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### B. Navigasi & Informasi Kampus 🗺️
