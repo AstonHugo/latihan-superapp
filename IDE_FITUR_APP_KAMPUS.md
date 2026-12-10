@@ -25,7 +25,11 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 
 ### A. Akademik & Pembelajaran 📚
 <!-- START MENAMBAHKAN DI SINI -->
-
+* **Nama Fitur:** Bank Soal
+* **Deskripsi Singkat:** Kumpulan soal latihan per mata kuliah.
+* **Target Pengguna Utama:** Mahasiswa S1 DTETI
+* **Value Proposition:** Mempermudah persiapan ujian.
+* **Diajukan oleh:** 123456
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### B. Navigasi & Informasi Kampus 🗺️
