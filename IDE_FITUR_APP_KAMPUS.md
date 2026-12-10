@@ -25,7 +25,11 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 
 ### A. Akademik & Pembelajaran 📚
 <!-- START MENAMBAHKAN DI SINI -->
-
+* **Nama Fitur:** Pengingat Deadline Tugas
+* **Deskripsi Singkat:** Fitur ini mengumpulkan deadline tugas dan praktikum dalam satu daftar dan mengirim pengingat sebelum jatuh tempo.
+* **Target Pengguna Utama:** Mahasiswa S1 DTETI
+* **Value Proposition:** Mengurangi tugas yang terlewat atau terlambat dikumpulkan.
+* **Diajukan oleh:** 538303
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### B. Navigasi & Informasi Kampus 🗺️
